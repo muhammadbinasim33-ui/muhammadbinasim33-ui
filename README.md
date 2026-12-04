@@ -19,7 +19,7 @@
 
 ## <span style="color:#D4AF37">✦</span> About Me
 
-I'm a Business Analytics student interested in turning data and ideas into useful, well-designed solutions. I enjoy working across analytics, business intelligence, data projects, and web-based tools.
+I am a Business Analytics student with a strong interest in data analytics, business intelligence, and technology-driven problem solving. My work focuses on applying analytical thinking to business challenges, developing data-informed solutions, and building practical projects that translate information into actionable insights.
 
 - 📊 Exploring data analysis, business intelligence, and decision-support solutions.
 - 🧩 Building practical projects that connect business needs with technology.
