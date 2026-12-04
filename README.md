@@ -1,6 +1,8 @@
 <!-- NAVY & GOLD PROFILE README -->
 <div align="center">
 
+  <img src="https://raw.githubusercontent.com/muhammadbinasim33-ui/muhammadbinasim33-ui/profile/navy-gold-visual-refresh/assets/profile-banner.svg" alt="Muhammad Bin Asim — Business Analytics, Data and BI" width="100%"/>
+
   <h1>Hi, I'm Muhammad Bin Asim 👋</h1>
   <h3>Business Analytics · Data & BI · Practical Problem Solving</h3>
 
