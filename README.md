@@ -15,6 +15,12 @@
     <a href="https://muhammad-bin-asim-portfolio.muhammadbinasim33.workers.dev"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-D4AF37?style=for-the-badge&labelColor=0B1F3A" alt="Portfolio"/></a>
     <a href="https://github.com/muhammadbinasim33-ui"><img src="https://img.shields.io/badge/GitHub-Follow-D4AF37?style=for-the-badge&labelColor=0B1F3A" alt="GitHub profile"/></a>
   </p>
+
+  <h3>Scan to Visit My Portfolio</h3>
+  <a href="https://muhammad-bin-asim-portfolio.muhammadbinasim33.workers.dev">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&format=svg&data=https%3A%2F%2Fmuhammad-bin-asim-portfolio.muhammadbinasim33.workers.dev" alt="QR code linking to Muhammad Bin Asim's live portfolio" width="190"/>
+  </a>
+  <p><sub>Scan this QR code with your phone to open my professional portfolio.</sub></p>
 </div>
 
 ---
